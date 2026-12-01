@@ -29,16 +29,16 @@ climate-downscaling-gan/
 
 3. Spatial Visualization: Generates side-by-side maps and plots (visualize_results.py) to inspect downscaled atmospheric fields.
 
-##**Tech Stack**
+## **Tech Stack**
 Language: Python
 Deep Learning: PyTorch
 Data & Scientific Computing: NumPy, SciPy, Pandas (plus GRIB/NetCDF/array tools as used in Scripts/)
 Visualization: Matplotlib
 
-##**Dataset & Weights Notes**
+## **Dataset & Weights Notes**
 Large ERA5/GRIB datasets and trained model weights exceeding GitHub's 25 MB upload limit are excluded from the repository. Place your local data files in the expected paths and adjust settings in config.py before running.
 
-##**Quick Start**
+## **Quick Start**
 1. **Clone the Repository**
     git clone [https://github.com/Arishta06/climate-downscaling-gan.git](https://github.com/Arishta06/climate-downscaling-gan.git)
     cd climate-downscaling-gan
