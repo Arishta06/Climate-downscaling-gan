@@ -39,21 +39,20 @@ Visualization: Matplotlib
 Large ERA5/GRIB datasets and trained model weights exceeding GitHub's 25 MB upload limit are excluded from the repository. Place your local data files in the expected paths and adjust settings in config.py before running.
 
 ##**Quick Start**
-1. Clone the Repository
-Bash
-git clone [https://github.com/Arishta06/climate-downscaling-gan.git](https://github.com/Arishta06/climate-downscaling-gan.git)
-cd climate-downscaling-gan
+1. **Clone the Repository**
+    git clone [https://github.com/Arishta06/climate-downscaling-gan.git](https://github.com/Arishta06/climate-downscaling-gan.git)
+    cd climate-downscaling-gan
 
-2. Install Dependencies
-Bash
-pip install -r requirements.txt
+2. **Install Dependencies**
+    ```Bash
+    pip install -r requirements.txt
 
-3. Run Training, Evaluation, and Visualization
-Bash
-python train_global_gan.py
-python evaluate_global_gan.py
-python test_global_gan.py
-python visualize_results.py
+3. **Run Training, Evaluation, and Visualization**
+    ```Bash
+    python train_global_gan.py
+    python evaluate_global_gan.py
+    python test_global_gan.py
+    python visualize_results.py
 
 
 Developed by Arishta Jaiswal (Arishta06) as part of a PyTorch climate and machine learning portfolio.
